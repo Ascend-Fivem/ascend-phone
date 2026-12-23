@@ -3,7 +3,7 @@ QB.Phone.Settings.Background = "default-qbcore";
 QB.Phone.Settings.OpenedTab = null;
 QB.Phone.Settings.Backgrounds = {
     'default-qbcore': {
-        label: "Standard Ascend"
+        label: "Standard QBCore"
     }
 };
 

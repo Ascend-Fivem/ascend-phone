@@ -187,7 +187,7 @@ Config.StoreApps = {
         slot = 16,
         Alerts = 0,
         password = true,
-        creator = 'Ascend',
+        creator = 'QBCore',
         title = 'Territory',
     },
 }

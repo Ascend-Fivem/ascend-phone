@@ -316,6 +316,7 @@ Ascend.Functions.CreateCallback('ascend-phone:server:PayInvoice', function(sourc
                     exports['ascend-phone']:sendNewMailToOffline(sendercitizenid, invoiceMailData)
                 end
                 TriggerEvent('ascend-phone:server:paidInvoice', source, invoiceId)
+                TriggerEvent('qb-phone:server:paidInvoice', source, invoiceId)
                 exports['ascend-banking']:AddMoney(society, amount, 'Phone invoice')
                 cb(true)
                 return
@@ -332,6 +333,7 @@ Ascend.Functions.CreateCallback('ascend-phone:server:DeclineInvoice', function(s
 
         if exists[1] and exists[1]['count'] == 1 then
             TriggerEvent('ascend-phone:server:declinedInvoice', source, invoiceId)
+            TriggerEvent('qb-phone:server:declinedInvoice', source, invoiceId)
             MySQL.query('DELETE FROM phone_invoices WHERE id = ? and citizenid = ? and candecline = ?', { invoiceId, Ply.PlayerData.citizenid, 1 })
             cb(true)
             return

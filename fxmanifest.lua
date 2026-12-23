@@ -6,6 +6,7 @@ description 'Allows players to access a phone to interact with various apps and 
 version '1.0.0'
 
 shared_scripts {
+    '@ascend-base/bridge/qb/names.lua', -- keep first
     'config.lua',
     '@ascend-apartments/config.lua'
 }
@@ -27,3 +28,5 @@ files {
     'html/img/backgrounds/*.png',
     'html/img/apps/*.png',
 }
+
+provide 'qb-phone'
