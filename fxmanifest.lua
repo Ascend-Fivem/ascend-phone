@@ -29,4 +29,4 @@ files {
     'html/img/apps/*.png',
 }
 
-provide 'qb-phone'
+provide 'qb-phone' 
